@@ -1,6 +1,6 @@
 export const translations = {
   en: {
-    appName: 'Manpower Connect',
+    appName: 'MasterFix Mz',
     post_a_job: 'Post a Job',
     find_jobs_nav: 'Find Jobs',
     find_workers_nav: 'Find Workers',
@@ -123,16 +123,16 @@ export const translations = {
     get_an_estimate: 'Get an Estimate',
 
     testimonials_title: "What Our Users Say",
-    testimonials_subtitle: "Hear from real people who found success on Manpower Connect.",
-    testimonial_quote_1: "Manpower Connect helped me find a qualified construction manager in just a few days. The platform is intuitive and efficient.",
+    testimonials_subtitle: "Hear from real people who found success on MasterFix Mz.",
+    testimonial_quote_1: "MasterFix Mz helped me find a qualified construction manager in just a few days. The platform is intuitive and efficient.",
     testimonial_quote_2: "As an electrician, finding consistent work was a challenge. Now, I have a steady stream of projects thanks to this platform.",
-    testimonial_quote_3: "We've hired our best talent through Manpower Connect. It's the go-to resource for skilled labor in Mozambique.",
+    testimonial_quote_3: "We've hired our best talent through MasterFix Mz. It's the go-to resource for skilled labor in Mozambique.",
     role_constructor: "Construction Company Owner",
     role_electrician: "Certified Electrician",
     role_company: "HR at Constructa Lda.",
   },
   pt: {
-    appName: 'Manpower Connect',
+    appName: 'MasterFix Mz',
     post_a_job: 'Publicar Vaga',
     find_jobs_nav: 'Procurar Vagas',
     find_workers_nav: 'Procurar Trabalhadores',
@@ -254,10 +254,10 @@ export const translations = {
     get_an_estimate: 'Obter uma Estimativa',
 
     testimonials_title: "O Que Dizem os Nossos Utilizadores",
-    testimonials_subtitle: "Ouça pessoas reais que encontraram sucesso na Manpower Connect.",
-    testimonial_quote_1: "A Manpower Connect ajudou-me a encontrar um gestor de construção qualificado em poucos dias. A plataforma é intuitiva e eficiente.",
+    testimonials_subtitle: "Ouça pessoas reais que encontraram sucesso na MasterFix Mz.",
+    testimonial_quote_1: "A MasterFix Mz ajudou-me a encontrar um gestor de construção qualificado em poucos dias. A plataforma é intuitiva e eficiente.",
     testimonial_quote_2: "Como eletricista, encontrar trabalho consistente era um desafio. Agora, tenho um fluxo constante de projetos graças a esta plataforma.",
-    testimonial_quote_3: "Contratámos os nossos melhores talentos através da Manpower Connect. É o recurso de referência para mão de obra qualificada em Moçambique.",
+    testimonial_quote_3: "Contratámos os nossos melhores talentos através da MasterFix Mz. É o recurso de referência para mão de obra qualificada em Moçambique.",
     role_constructor: "Dono de Empresa de Construção",
     role_electrician: "Eletricista Certificado",
     role_company: "RH na Constructa Lda.",

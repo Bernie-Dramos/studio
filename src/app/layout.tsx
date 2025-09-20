@@ -6,7 +6,7 @@ import { Header } from '@/components/layout/header';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Manpower Connect',
+  title: 'MasterFix Mz',
   description: 'A job platform for the Mozambican market.',
 };
 
