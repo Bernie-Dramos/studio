@@ -1,4 +1,4 @@
-import { HardHat, Wrench, Plug, Droplets, PaintRoller } from 'lucide-react';
+import { HardHat, Wrench, Plug, Droplets, PaintRoller, Shield, Car, Cog } from 'lucide-react';
 
 export const jobCategories = [
   { id: 1, name: 'construction', icon: HardHat, color: 'text-yellow-600' },
@@ -6,6 +6,9 @@ export const jobCategories = [
   { id: 3, name: 'electrical', icon: Plug, color: 'text-orange-600' },
   { id: 4, name: 'mechanic', icon: Wrench, color: 'text-gray-600' },
   { id: 5, name: 'painting', icon: PaintRoller, color: 'text-purple-600' },
+  { id: 6, name: 'security', icon: Shield, color: 'text-red-600' },
+  { id: 7, name: 'automotive', icon: Car, color: 'text-green-600' },
+  { id: 8, name: 'engineering', icon: Cog, color: 'text-indigo-600' },
 ];
 
 export const jobs = [
@@ -62,5 +65,167 @@ export const jobs = [
     location: 'Matola',
     payment: '22,000 MZN',
     category: jobCategories[0],
+  },
+  {
+    id: 7,
+    title: 'security_guard_title',
+    description: 'security_guard_desc',
+    company: 'G4S Mozambique',
+    location: 'Maputo',
+    payment: '16,000 MZN',
+    category: jobCategories[5],
+  },
+  {
+    id: 8,
+    title: 'driver_title',
+    description: 'driver_desc',
+    company: 'Transportes Oliveiras',
+    location: 'Beira',
+    payment: '28,000 MZN',
+    category: jobCategories[6],
+  },
+  {
+    id: 9,
+    title: 'mechanical_engineer_title',
+    description: 'mechanical_engineer_desc',
+    company: 'Mozal',
+    location: 'Matola',
+    payment: '75,000 MZN',
+    category: jobCategories[7],
+  },
+];
+
+export const workers = [
+    {
+      id: 1,
+      name: 'José Manhique',
+      trade: 'plumbing',
+      location: 'Maputo',
+      rating: 4.8,
+      reviews: 45,
+      skills: ['pipe_fitting', 'drain_cleaning', 'water_heater_installation'],
+    },
+    {
+      id: 2,
+      name: 'Maria João',
+      trade: 'electrical',
+      location: 'Matola',
+      rating: 4.9,
+      reviews: 62,
+      skills: ['wiring', 'fixture_installation', 'panel_upgrades'],
+    },
+    {
+      id: 3,
+      name: 'Carlos Alberto',
+      trade: 'construction',
+      location: 'Beira',
+      rating: 4.5,
+      reviews: 30,
+      skills: ['bricklaying', 'concrete_work', 'framing'],
+    },
+    {
+      id: 4,
+      name: 'Fátima Silva',
+      trade: 'painting',
+      location: 'Nampula',
+      rating: 4.7,
+      reviews: 25,
+      skills: ['interior_painting', 'exterior_painting', 'surface_preparation'],
+    },
+    {
+      id: 5,
+      name: 'António Costa',
+      trade: 'mechanic',
+      location: 'Maputo',
+      rating: 4.6,
+      reviews: 51,
+      skills: ['engine_diagnostics', 'brake_repair', 'oil_change'],
+    },
+     {
+      id: 6,
+      name: 'Sofia Mendes',
+      trade: 'construction',
+      location: 'Maputo',
+      rating: 4.9,
+      reviews: 38,
+      skills: ['tiling', 'drywall', 'project_management'],
+    },
+     {
+      id: 7,
+      name: 'Pedro Nunes',
+      trade: 'security',
+      location: 'Matola',
+      rating: 4.8,
+      reviews: 55,
+      skills: ['patrolling', 'cctv_monitoring', 'access_control'],
+    },
+     {
+      id: 8,
+      name: 'Julio Macamo',
+      trade: 'automotive',
+      location: 'Beira',
+      rating: 4.7,
+      reviews: 40,
+      skills: ['heavy_truck_driving', 'logistics', 'defensive_driving'],
+    },
+];
+
+export const manufacturers = [
+    {
+        id: 1,
+        name: 'Cimentos de Moçambique',
+        specialty: 'Cement and Building Materials',
+        location: 'Matola',
+        rating: 4.7,
+        reviews: 120,
+        materials: ['Cement', 'Aggregates', 'Concrete Blocks']
+    },
+    {
+        id: 2,
+        name: 'Mozal Aluminium',
+        specialty: 'Aluminium Smelting',
+        location: 'Matola',
+        rating: 4.9,
+        reviews: 250,
+        materials: ['Primary Aluminium Ingots']
+    },
+    {
+        id: 3,
+        name: 'Tex-Fabril',
+        specialty: 'Textiles and Garments',
+        location: 'Maputo',
+        rating: 4.5,
+        reviews: 85,
+        materials: ['Cotton Fabric', 'Polyester', 'Apparel']
+    },
+    {
+        id: 4,
+        name: 'Madeiras de Manica',
+        specialty: 'Wood and Timber Products',
+        location: 'Manica',
+        rating: 4.6,
+        reviews: 60,
+        materials: ['Hardwood', 'Plywood', 'Furniture']
+    }
+]
+
+export const testimonials = [
+  {
+    id: 1,
+    name: 'João Silva',
+    role: 'role_constructor',
+    quote: 'testimonial_quote_1',
+  },
+  {
+    id: 2,
+    name: 'Marta Abreu',
+    role: 'role_electrician',
+    quote: 'testimonial_quote_2',
+  },
+  {
+    id: 3,
+    name: 'Constructa Lda.',
+    role: 'role_company',
+    quote: 'testimonial_quote_3',
   },
 ];
